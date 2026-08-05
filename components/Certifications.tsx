@@ -87,7 +87,7 @@ export default function Certifications() {
               </p>
 
               <a
-                href={certificate.pdf}
+               href={certificate.image}
                 target="_blank"
                 className="inline-flex items-center gap-2 mt-8 text-blue-400 hover:text-blue-300"
               >
